@@ -16,6 +16,7 @@ known gaps and improvement opportunities are.
 | [05-testing-strategy.md](05-testing-strategy.md) | How the driver is tested without hardware, and what each test tier proves |
 | [06-hardware-notes.md](06-hardware-notes.md) | Field facts about the real C1: timing, ports, quirks, measured numbers |
 | [07-future-work.md](07-future-work.md) | Express scan, other models, and honest gaps vs. other drivers |
+| [../docs/papers/README.md](../docs/papers/README.md) | Which papers and projects are worth reading to take the driver further? |
 
 ## The two ideas that shaped everything
 
